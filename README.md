@@ -1,11 +1,9 @@
 # Reto 100 Casillas · App Android (CLP)
 
-Proyecto Android en Kotlin con WebView nativo, alarmas diarias aleatorias (`AlarmManager`), notificaciones nativas y respaldo JSON/Calendario.
+Proyecto completo listo para compilar el archivo `.apk` instalable mediante **GitHub Actions**.
 
-## Cómo compilar el APK en GitHub
-
-1. Descomprime este archivo `.zip` en una carpeta de tu computador.
-2. Sube **todos los archivos y carpetas descomprimidos** (asegurándote de incluir la carpeta oculta `.github`) a tu repositorio de GitHub.
-3. En GitHub, abre la pestaña **Actions** → selecciona **Compilar APK Android** (o haz clic en **Run workflow** si no se inició automáticamente).
-4. Cuando finalice en verde, entra a la ejecución y descarga el archivo **Reto100Casillas-APK** desde la sección **Artifacts**.
-5. Descomprime ese artefacto para obtener `app-debug.apk` e instálalo en tu Android.
+## Estructura de carpetas
+- `.github/workflows/main.yml`: Flujo automatizado con Java 17, Gradle 8.7 y generación del ícono personalizado (`$` + `Reto 100`).
+- `app/src/main/assets/index.html`: Interfaz y lógica completa de ahorro en CLP.
+- `app/src/main/java/cl/brz/reto100casillas/`: Código nativo Kotlin (`MainActivity.kt` y `ReminderReceiver.kt`) para notificaciones en segundo plano, calendario `.ics` y respaldo JSON.
+- `app/src/main/res/mipmap-*/`: Íconos personalizados del lanzador (`ic_launcher.png` e `ic_launcher_round.png`).
